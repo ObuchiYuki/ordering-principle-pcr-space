@@ -1,0 +1,9 @@
+import LOPPCRSpace.Statement
+import LOPPCRSpace.Main
+import LOPPCRSpace.MainTerm
+import LOPPCRSpace.LemmaLB8
+import LOPPCRSpace.LemmaLB4
+import LOPPCRSpace.Tests
+import LOPPCRSpace.StatementTests
+import LOPPCRSpace.RefutationTests
+import LOPPCRSpace.SatTests

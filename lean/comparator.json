@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LOPPCRSpace",
+  "theorem_names": [
+    "LOPPCRSpace.main_semantic4",
+    "LOPPCRSpace.main_semantic4_OP",
+    "LOPPCRSpace.main_PCR_term4",
+    "LOPPCRSpace.main_PCR_term4_OP",
+    "LOPPCRSpace.main_semantic8",
+    "LOPPCRSpace.main_semantic8_OP",
+    "LOPPCRSpace.main_PCR_term8",
+    "LOPPCRSpace.main_PCR_term8_OP",
+    "LOPPCRSpace.main_semantic",
+    "LOPPCRSpace.main_semantic_OP",
+    "LOPPCRSpace.main_PCR_term",
+    "LOPPCRSpace.main_PCR_term_OP",
+    "LOPPCRSpace.main_PCR",
+    "LOPPCRSpace.main_PCR_OP",
+    "LOPPCRSpace.main_PCR_univ",
+    "LOPPCRSpace.main_PCR_OP_univ"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+type: software
+title: "Term Space of PCR Refutations of the Linear Ordering Principle with Wide Clauses Is Linear in the Number of Elements"
+abstract: >-
+  For every n >= 2 and every field, every polynomial calculus resolution (PCR)
+  refutation of the linear ordering principle LOP_n in the encoding with wide
+  clauses (the formula of Galesi, Kolodziejczyk and Thapen, Corollary 7.2), or
+  of its subformula OP_n (the graph tautology GT_n up to renaming), has term
+  space s > (n - 2)/4; the same holds in every configurational proof system.
+  A refutation of term space at most n + 10 exists, so the bounds agree up to
+  a constant factor. The bound is linear in the number n of elements, of order
+  sqrt(N) in the number N = n(n - 1) of variables. The lower bounds (with the
+  constants 12, 8 and 4) are machine-checked in Lean 4; the upper bound is
+  proved on paper only. Developed with AI assistance and checked by AI models
+  of two families; not peer-reviewed.
+authors:
+  - given-names: Yuki
+    family-names: Obuchi
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/ObuchiYuki/ordering-principle-pcr-space"
+url: "https://github.com/ObuchiYuki/ordering-principle-pcr-space"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - proof complexity
+  - polynomial calculus
+  - space complexity
+  - ordering principle
+  - graph tautologies
+  - Lean 4

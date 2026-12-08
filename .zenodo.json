@@ -1,0 +1,66 @@
+{
+  "title": "Term Space of PCR Refutations of the Linear Ordering Principle with Wide Clauses Is Linear in the Number of Elements",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>For every n &ge; 2 and every field, every polynomial calculus resolution (PCR) refutation of the linear ordering principle LOP<sub>n</sub> in the encoding with wide clauses (the formula of Galesi, Ko&lstrok;odziejczyk and Thapen, Corollary 7.2), or of its subformula OP<sub>n</sub> (the graph tautology GT<sub>n</sub> up to renaming), has term space s &gt; (n &minus; 2)/4; the same holds for the term space of refutations in every configurational proof system. A refutation of term space at most n + 10 exists, so the bounds agree up to a constant factor. The lower bound known to us in the published literature for these formulas and this measure is &Omega;(&radic;n). The bound is linear in the number n of elements and of order &radic;N in the number N = n(n &minus; 1) of variables; it concerns the wide-clause encodings only, not the constant-width versions. The lower bounds (with the constants 12, 8 and 4) are machine-checked in Lean 4; the upper bound is proved on paper only. Developed with AI assistance and checked by AI models of two families; not peer-reviewed.</p>",
+  "creators": [
+    {
+      "name": "Obuchi, Yuki"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "proof complexity",
+    "polynomial calculus",
+    "space complexity",
+    "ordering principle",
+    "graph tautologies",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.4086/toc.2025.v021a006",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.4086/toc.2025.v021a004",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1137/S0097539700366735",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1145/2699438",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1007/978-3-319-73453-8",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://github.com/ObuchiYuki/tseitin-pcr-linear-space",
+      "relation": "references",
+      "scheme": "url",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/ObuchiYuki/ordering-principle-pcr-space",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "version": "1.0.0"
+}

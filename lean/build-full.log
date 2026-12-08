@@ -1,0 +1,131 @@
+== LOPPCRSpace.Rado
+LOPPCRSpace/Rado.lean:286:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+LOPPCRSpace/Rado.lean:312:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+== LOPPCRSpace.Statement
+== LOPPCRSpace.Reduction
+== LOPPCRSpace.Graphic
+LOPPCRSpace/Graphic.lean:191:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+LOPPCRSpace/Graphic.lean:191:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+== LOPPCRSpace.Orders
+== LOPPCRSpace.LemmaLB
+== LOPPCRSpace.OrderO2
+LOPPCRSpace/OrderO2.lean:181:16: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pvec, h1.symm, h2.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LOPPCRSpace/OrderO2.lean:188:10: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hab.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LOPPCRSpace/OrderO2.lean:190:10: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hab]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+== LOPPCRSpace.Items
+== LOPPCRSpace.LemmaLBProof
+LOPPCRSpace/LemmaLBProof.lean:211:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+LOPPCRSpace/LemmaLBProof.lean:211:33: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+LOPPCRSpace/LemmaLBProof.lean:320:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LOPPCRSpace/LemmaLBProof.lean:320:14: warning: Unused tactic linter: `exact absurd this.2 (by decide)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+== LOPPCRSpace.Main
+== LOPPCRSpace.MainTerm
+== LOPPCRSpace.LemmaLB8
+LOPPCRSpace/LemmaLB8.lean:100:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+LOPPCRSpace/LemmaLB8.lean:100:33: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+LOPPCRSpace/LemmaLB8.lean:244:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LOPPCRSpace/LemmaLB8.lean:244:14: warning: Unused tactic linter: `exact absurd this.2 (by decide)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+== LOPPCRSpace.LemmaLB4
+LOPPCRSpace/LemmaLB4.lean:246:21: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+LOPPCRSpace/LemmaLB4.lean:246:33: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+LOPPCRSpace/LemmaLB4.lean:373:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LOPPCRSpace/LemmaLB4.lean:373:14: warning: Unused tactic linter: `exact absurd this.2 (by decide)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+== LOPPCRSpace.Tests
+== LOPPCRSpace.StatementTests
+== LOPPCRSpace.RefutationTests
+== LOPPCRSpace.SatTests
+== LOPPCRSpace
+== Challenge
+Challenge.lean:15:8: warning: declaration uses `sorry`
+Challenge.lean:16:8: warning: declaration uses `sorry`
+Challenge.lean:17:8: warning: declaration uses `sorry`
+Challenge.lean:18:8: warning: declaration uses `sorry`
+Challenge.lean:21:8: warning: declaration uses `sorry`
+Challenge.lean:22:8: warning: declaration uses `sorry`
+Challenge.lean:23:8: warning: declaration uses `sorry`
+Challenge.lean:24:8: warning: declaration uses `sorry`
+Challenge.lean:27:8: warning: declaration uses `sorry`
+Challenge.lean:28:8: warning: declaration uses `sorry`
+Challenge.lean:29:8: warning: declaration uses `sorry`
+Challenge.lean:30:8: warning: declaration uses `sorry`
+Challenge.lean:31:8: warning: declaration uses `sorry`
+Challenge.lean:32:8: warning: declaration uses `sorry`
+Challenge.lean:33:8: warning: declaration uses `sorry`
+Challenge.lean:34:8: warning: declaration uses `sorry`
+== LOPPCRSpace.Axioms
+'LOPPCRSpace.main_semantic4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_semantic4_OP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR_term4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR_term4_OP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_semantic8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_semantic8_OP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR_term8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR_term8_OP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_semantic_OP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR_term_OP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR_OP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.main_PCR_OP_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.lemmaLB4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.lemmaO2_order_notMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.lemmaLB8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.lemmaLB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.house_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.lemmaO2_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.card_verts_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.pcr_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.semantic_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.pcr_main_of_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.pcr_main_OP_of_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.exists_functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.graphicRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LOPPCRSpace.ordWorld_sat_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatroidRado.RankFn.rado' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD OK
+EXIT 0

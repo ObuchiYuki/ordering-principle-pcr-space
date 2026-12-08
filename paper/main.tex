@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Term Space of PCR Refutations of the Linear Ordering Principle with Wide Clauses Is Linear in the Number of Elements},
+  pdfauthor={Yuki Obuchi},
+  pdfsubject={Lower bounds on the term space of polynomial calculus resolution refutations of ordering principle formulas},
+  pdfkeywords={proof complexity, polynomial calculus, space complexity, ordering principle, graph tautologies, Lean 4},
+  pdfcreator={LaTeX},
+}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\sloppy
+\title{Term Space of PCR Refutations of the Linear Ordering Principle\\ with Wide Clauses Is Linear in the Number of Elements}
+\author{Yuki Obuchi}
+\date{Research note, first published 2026-12-08\\ \small \url{https://github.com/ObuchiYuki/ordering-principle-pcr-space}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $\mathrm{LOP}_n$ be the CNF formula of the linear ordering principle on $n \ge 2$ elements in the encoding with one clause of width $n - 1$ per element (the formula of [GKT25, Corollary 7.2]), and let $\mathrm{OP}_n$ be the formula obtained from it by removing the linearity clauses; up to a renaming of variables, $\mathrm{OP}_n$ is the graph tautology $\mathrm{GT}_n$ of [ABRW02]. We show that every refutation of $\mathrm{LOP}_n$ or of $\mathrm{OP}_n$ in polynomial calculus resolution (PCR), over an arbitrary field, contains a configuration with more than $(n - 2)/12$ distinct terms (monomials without coefficients); a sharper count in the same argument gives $(n - 2)/8$, and, in addition, a modification of the repair step gives $(n - 2)/4$. The same bounds hold for the term space of refutations in every configurational proof system in the sense of Galesi, Kołodziejczyk and Thapen. No assumption is made on the degree or the length of the refutation, on the reuse of axioms, or on the characteristic. In the other direction we give, for every $n$ and every field, a PCR refutation of $\mathrm{OP}_n$ in which every configuration has at most $n + 10$ distinct terms, so the lower and upper bounds agree up to a constant factor. The lower bound known to us in the published literature for these formulas and this measure is $\Omega(\sqrt{n})$ [GKT25, Corollary 7.2]. The result covers, in particular, the case of graph tautologies named in Question 5.2 of [Bon17]. The bound is linear in the number $n$ of elements; since the formulas have $N = n(n - 1)$ variables, it is of the order of $\sqrt{N}$ in terms of the number of variables. It concerns the encoding with wide clauses only. The constant-width versions of the ordering principle (the graph ordering principle over graphs of bounded degree, and the 3-CNF version with extension variables), which the open statements in the literature are for the most part naturally read as concerning, are not covered, and the argument as written does not apply to them; for these versions, and for functional pigeonhole formulas, the question remains open. The proof follows the locality-lemma approach of [ABRW02] and of Bonacina and Galesi, with the product structure of the witnesses replaced by independent sets of the graphic matroid of the complete graph $K_n$: a nonempty set of linear orders, defined by binary clauses on pairwise distinct pairs of elements whose union is a forest in $K_n$, is carried along the refutation, and after each download of a wide clause a compression lemma, based on a deficiency-maximizing family and on Rado's theorem on independent transversals in a contraction of that matroid, replaces it by a set of the same kind with at most $2s$ binary clauses, where $s$ is the space. The lower bounds, with the constants $12$, $8$ and $4$, have machine-checked proofs in Lean 4 with Mathlib, in the semantic form and for PCR term space; the formal statements have been read against the definitions of [GKT25] by AI models, and the upper bound is not formalized (Section 6). The derivations and checks were made with AI assistance; the note has not been peer-reviewed.
+\end{abstract}
+
+\input{body.tex}
+
+\input{refs.tex}
+
+\vfill
+\noindent\small This note is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The accompanying code is MIT-licensed.
+\end{document}
