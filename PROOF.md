@@ -440,7 +440,7 @@ The argument was found, and the proofs, the verifier and the Lean formalization 
 - [BG15] I. Bonacina, N. Galesi. A framework for space complexity in algebraic proof systems. J. ACM 62(3), Article 23, pp. 1–20, 2015. doi 10.1145/2699438.
 - [BN21] S. Buss, J. Nordström. Proof complexity and SAT solving. Chapter 7 in: A. Biere, M. Heule, H. van Maaren, T. Walsh (eds.), Handbook of Satisfiability, 2nd edition, IOS Press, 2021, pp. 233–350. doi 10.3233/FAIA200990.
 - [Bon17] I. Bonacina. Space in Weak Propositional Proof Systems. Springer, Cham, 2017. doi 10.1007/978-3-319-73453-8.
-- [Tse26] Y. Obuchi. Linear monomial space lower bounds for Tseitin formulas in PCR. Research note, 2026. https://github.com/ObuchiYuki/tseitin-pcr-linear-space.
+- [Tse26] Y. Obuchi. Monomial space lower bounds for PCR refutations of Tseitin formulas: terminal separation and linear bounds on expanders. Research note, 2026. Zenodo, doi 10.5281/zenodo.24968873. https://github.com/ObuchiYuki/tseitin-pcr-linear-space.
 - [FLMNV25] Y. Filmus, M. Lauria, M. Mikša, J. Nordström, M. Vinyals. Towards an understanding of polynomial calculus: new separations and lower bounds. Theory of Computing 21, Article 4, pp. 1–48, 2025. doi 10.4086/toc.2025.v021a004.
 - [FLNRT15] Y. Filmus, M. Lauria, J. Nordström, N. Ron-Zewi, N. Thapen. Space complexity in polynomial calculus. SIAM J. Comput. 44(4) (2015) 1119–1153. doi 10.1137/120895950.
 - [GKT25] N. Galesi, L. A. Kołodziejczyk, N. Thapen. Polynomial calculus space and resolution width. Theory of Computing 21, Article 6, pp. 1–29, 2025. doi 10.4086/toc.2025.v021a006.

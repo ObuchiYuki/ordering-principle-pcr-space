@@ -4,9 +4,11 @@
 
 [![verify](https://github.com/ObuchiYuki/ordering-principle-pcr-space/actions/workflows/verify.yml/badge.svg)](https://github.com/ObuchiYuki/ordering-principle-pcr-space/actions/workflows/verify.yml)
 [![lean](https://github.com/ObuchiYuki/ordering-principle-pcr-space/actions/workflows/lean.yml/badge.svg)](https://github.com/ObuchiYuki/ordering-principle-pcr-space/actions/workflows/lean.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968891.svg)](https://doi.org/10.5281/zenodo.24968891)
 
 **Author:** Yuki Obuchi  
 **First published:** 2026-12-08  
+**DOI:** [10.5281/zenodo.24968891](https://doi.org/10.5281/zenodo.24968891) (all versions)  
 **Status:** research note (not peer-reviewed). The lower bounds are machine-checked in Lean 4 ([lean/](lean/)); the upper bound (Proposition U) is proved on paper only. Developed with AI assistance and checked by AI models of two families; no human expert has reviewed the proofs.
 
 ## The setting
@@ -114,7 +116,7 @@ python3 verify.py --deep   # larger n, about 1 minute
 - [FLMNV25] Y. Filmus, M. Lauria, M. Mikša, J. Nordström, M. Vinyals. Towards an understanding of polynomial calculus: new separations and lower bounds. Theory of Computing 21, Article 4, 2025.
 - [GKT25] N. Galesi, L. A. Kołodziejczyk, N. Thapen. Polynomial calculus space and resolution width. Theory of Computing 21, Article 6, 2025.
 - [LMNV25] M. Lauria, M. Mikša, J. Nordström, M. Vinyals. A simplified proof for the monomial space complexity of random 4-CNF formulas in polynomial calculus. To appear in Theory of Computing (2026).
-- [Tse26] Y. Obuchi. Linear monomial space lower bounds for Tseitin formulas in PCR. Research note, 2026. https://github.com/ObuchiYuki/tseitin-pcr-linear-space
+- [Tse26] Y. Obuchi. Monomial space lower bounds for PCR refutations of Tseitin formulas: terminal separation and linear bounds on expanders. Research note, 2026. Zenodo, doi 10.5281/zenodo.24968873. https://github.com/ObuchiYuki/tseitin-pcr-linear-space
 
 The full list is in [PROOF.md](PROOF.md).
 
@@ -122,7 +124,7 @@ The full list is in [PROOF.md](PROOF.md).
 
 Use GitHub's "Cite this repository" button, or see [CITATION.cff](CITATION.cff).
 
-> Yuki Obuchi. *Term Space of PCR Refutations of the Linear Ordering Principle with Wide Clauses Is Linear in the Number of Elements.* Research note, 2026. https://github.com/ObuchiYuki/ordering-principle-pcr-space
+> Yuki Obuchi. *Term Space of PCR Refutations of the Linear Ordering Principle with Wide Clauses Is Linear in the Number of Elements.* Research note, 2026. Zenodo. https://doi.org/10.5281/zenodo.24968891. https://github.com/ObuchiYuki/ordering-principle-pcr-space
 
 ## Acknowledgments
 

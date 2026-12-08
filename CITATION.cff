@@ -17,7 +17,8 @@ abstract: >-
 authors:
   - given-names: Yuki
     family-names: Obuchi
-version: 1.0.0
+version: 1.0.1
+doi: 10.5281/zenodo.24968891
 date-released: 2026-12-08
 repository-code: "https://github.com/ObuchiYuki/ordering-principle-pcr-space"
 url: "https://github.com/ObuchiYuki/ordering-principle-pcr-space"
@@ -31,3 +32,7 @@ keywords:
   - ordering principle
   - graph tautologies
   - Lean 4
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24968891
+    description: Concept DOI (all versions)
